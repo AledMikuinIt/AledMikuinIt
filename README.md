@@ -1,17 +1,32 @@
-## Hi there 👋
+hey 👋
 
-<!--
-**AledMikuinIt/AledMikuinIt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I write **low-level C code**, mostly hobby projects on my free time since September 2025. I like understanding how systems actually work: memory, processes, CPU registers, that kind of thing.
 
-Here are some ideas to get you started:
+## What I'm doing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-In progress... I dont have much time to do a clean README but im just a guy that loves low level programming & stuff
+Building small projects to learn:
+- Windows internals (PEB, LDR, debuggers)
+- Inline hooking & code patching
+- ELF format & memory layout
+- Exception handling & breakpoints
+- Basic microarchitecture stuff (cache, memory latency)
+
+Each project has a README documenting what I learned and what doesn't work yet.
+
+## Projects
+
+Look through the repos, they're organized by topic (hooks, debuggers, microarch, etc). Started simple, getting slightly more complex.
+
+## Right now
+
+Working on anti-debug techniques and code obfuscation. Still learning the basics.
+
+## Say hi
+
+- **Email**: [aledmikuin.it@gmail.com]
+
+Or just open an issue on any repo if you have questions.
+
+---
+
+*For learning & understanding. Not for anything malicious.*
