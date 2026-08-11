@@ -13,14 +13,6 @@ Building small projects to learn:
 
 Each project has a README documenting what I learned and what doesn't work yet.
 
-## Projects
-
-Look through the repos, they're organized by topic (hooks, debuggers, microarch, etc). Started simple, getting slightly more complex.
-
-## Right now
-
-Working on anti-debug techniques and code obfuscation. Still learning the basics.
-
 ## Say hi
 
 - **Email**: [aledmikuin.it@gmail.com]
