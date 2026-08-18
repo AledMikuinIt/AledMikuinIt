@@ -10,6 +10,7 @@ Building small projects to learn:
 - ELF format & memory layout
 - Exception handling & breakpoints
 - Basic microarchitecture stuff (cache, memory latency)
+- llama
 
 Each project has a README documenting what I learned and what doesn't work yet.
 
